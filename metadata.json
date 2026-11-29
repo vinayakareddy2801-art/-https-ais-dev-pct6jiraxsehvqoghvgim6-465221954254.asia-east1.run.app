@@ -1,0 +1,6 @@
+{
+  "name": "FieldCare Triage",
+  "description": "AI-assisted clinical triage, vital-sign risk stratification, and SBAR referral workstation for rural clinics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
